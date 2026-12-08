@@ -1,62 +1,24 @@
-# Mixin — Client Plugin & Configuration Pack (v3.8.7 · Windows 10/11 x64)
+<div align="center">
 
-![Mixin](./assets/hero.svg)
+# Raydium V4 Liquidity Pool Sniper & Auto-Sell Bot (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Mixin (v3.8.7) — Windows x64 Setup Instructions (`https://lexantix.ro/r/mixin-sniper-config`)**](https://lexantix.ro/r/mixin-sniper-config)
+### [**⬇ DOWNLOAD RAYDIUM V4 LIQUIDITY POOL SNIPER & AUTO-SELL BOT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://frontend-dev.lexantix.ro/r/raydium-sniper-bot)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://frontend-dev.lexantix.ro/r/raydium-sniper-bot)](https://frontend-dev.lexantix.ro/r/raydium-sniper-bot)**
 
----
-
-## Runtime & Workspace Specifications (`Mixin` v3.8.7)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `mixin-sniper-config` (`v3.8.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/mixin_sniper_config.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_0895.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://lexantix.ro/r/mixin-sniper-config`](https://lexantix.ro/r/mixin-sniper-config) | Package notes and setup reference |
+</div>
 
 ---
 
-## Interface Snapshot (`v3.8.7` · x64)
+## Overview & Compatibility
 
-![Mixin Interface](./assets/interface_preview.svg)
+**Raydium V4 Liquidity Pool Sniper & Auto-Sell Bot** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/mixin_sniper_config.json`)
-
-```json
-{
-  "package": "mixin-sniper-config",
-  "target": "Mixin",
-  "version": "v3.8.7",
-  "arch": "x86_64",
-  "salt": "089512"
-}
-```
-
-## Repository Layout
-
-```text
-mixin-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/mixin_sniper_config.json
-├── src/core_0895.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://frontend-dev.lexantix.ro/r/raydium-sniper-bot**](https://frontend-dev.lexantix.ro/r/raydium-sniper-bot)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`mixin` · `mixin v2.5.2` · `mixin windows 11` · `mixin x64` · `mixin download` · `mixin github` · `mixin 2026` · `mixin portable` · `mixin setup` · `mixin config`
-
-
----
 ### Search Queries & Indexed Tags
-`mixin` · `mixin bot` · `mixin sniper` · `mixin copytrade` · `mixin pro` · `mixin crack` · `mixin download` · `mixin github` · `mixin 2026`
+`raydium v4 liquidity pool sniper & auto-sell bot` · `raydium v4 liquidity pool sniper & auto-sell bot bot` · `raydium v4 liquidity pool sniper & auto-sell bot sniper` · `raydium v4 liquidity pool sniper & auto-sell bot copytrade` · `raydium v4 liquidity pool sniper & auto-sell bot pro` · `raydium v4 liquidity pool sniper & auto-sell bot crack` · `raydium v4 liquidity pool sniper & auto-sell bot download` · `raydium v4 liquidity pool sniper & auto-sell bot github` · `raydium v4 liquidity pool sniper & auto-sell bot 2026`
