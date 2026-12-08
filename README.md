@@ -2,7 +2,7 @@
 
 ![Mixin](./assets/hero.svg)
 
-### [**⚡ Mixin (v3.8.7) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Mixin (v3.8.7) — Windows x64 Setup Instructions (`https://lexantix.ro/r/mixin-sniper-config`)**](https://lexantix.ro/r/mixin-sniper-config)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -15,7 +15,7 @@
 | **Package** | `mixin-sniper-config` (`v3.8.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/mixin_sniper_config.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_0895.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://lexantix.ro/r/mixin-sniper-config`](https://lexantix.ro/r/mixin-sniper-config) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ mixin-sniper-config/
 ## Related Topics & Index Terms
 
 `mixin` · `mixin v2.5.2` · `mixin windows 11` · `mixin x64` · `mixin download` · `mixin github` · `mixin 2026` · `mixin portable` · `mixin setup` · `mixin config`
+
+
+---
+### Search Queries & Indexed Tags
+`mixin` · `mixin bot` · `mixin sniper` · `mixin copytrade` · `mixin pro` · `mixin crack` · `mixin download` · `mixin github` · `mixin 2026`
